@@ -1,0 +1,12 @@
+# Ignore build files
+bin/
+target/
+
+# Ignore test outputs
+test-output/
+
+# Ignore class files
+*.class
+
+# Eclipse files
+.metadata/
